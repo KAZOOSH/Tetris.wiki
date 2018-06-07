@@ -7,6 +7,7 @@ Infrarot Webcam
 * 63€
 
 [Wii-Controller Nachbau](https://www.robotshop.com/letsmakerobots/wii-ir-camera-standalone-sensor)
+https://www.dfrobot.com/product-1088.html
 
 # Projektion
 
