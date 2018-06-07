@@ -6,6 +6,8 @@ Infrarot Webcam
 * 720p @ 60fps
 * 63€
 
+[Wii-Controller Nachbau](https://www.robotshop.com/letsmakerobots/wii-ir-camera-standalone-sensor)
+
 # Projektion
 
 * 2 Laken  1,60x4,0m
