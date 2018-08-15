@@ -6,7 +6,8 @@ gesprochene Samples
 * Spieler 1 gewinnt
 * Spieler 2 gewinnt
 
-* (diverse Effekte)
+* Wind
+* Regen
 
 soundeffekte
 * Stein wird erstellt
