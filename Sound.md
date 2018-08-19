@@ -13,19 +13,21 @@
 * kleiner Stein - маленький камень
 * springender Stein - прыгающий камень
 * eisiger Stein - ледяной камень
-* schneller Stein
-* drehender Stein
-* explosiver Stein 
-* klebender Stein
-* Kettenstein
-* Glasstein
+* schneller Stein - быстрый камень
+* drehender Stein - поворотный камень
+* explosiver Stein - взрывчатый камень
+* klebender Stein - клейкий камень
+* Kettenstein - цепь камень
+* Glasstein - стекло камень
 
 ### Umgebung
-* Wind
-* Regen
-* Nacht
-* großer Kontrollstab
-* kleiner Kontrollstab
+* Wind - ветер
+* Regen - переполох
+* Nacht - ночь
+* großer Kontrollstab - большая панель управления
+* kleiner Kontrollstab - небольшая панель управления
+* kleiner Stab - небольшой персонал
+* großer Stab - большой персонал
 
 ## soundeffekte
 * Stein wird erstellt
