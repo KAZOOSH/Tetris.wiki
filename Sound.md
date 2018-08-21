@@ -6,7 +6,9 @@
 * Spieler 1 gewinnt - Игрок 1 побеждает
 * Spieler 2 gewinnt - Игрок 2 побеждает
 * Unentschieden - нерешительный
+* staple Steine - стековые камни
 * böses Lachen in 3 verschiedenen Varianten
+
 
 ## Effekte
 ### Steine
