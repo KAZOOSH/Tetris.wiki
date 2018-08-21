@@ -6,7 +6,6 @@
 * Spieler 1 gewinnt - Игрок 1 побеждает
 * Spieler 2 gewinnt - Игрок 2 побеждает
 * Unentschieden - нерешительный
-
 * böses Lachen in 3 verschiedenen Varianten
 
 ## Effekte
