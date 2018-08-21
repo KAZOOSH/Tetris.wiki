@@ -7,6 +7,8 @@
 * Spieler 2 gewinnt - Игрок 2 побеждает
 * Unentschieden - нерешительный
 
+* böses Lachen in 3 verschiedenen Varianten
+
 ## Effekte
 ### Steine
 * schwerer Stein - тяжелый камень
