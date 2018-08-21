@@ -5,6 +5,7 @@
 * Los! - идти!
 * Spieler 1 gewinnt - Игрок 1 побеждает
 * Spieler 2 gewinnt - Игрок 2 побеждает
+* Unentschieden - нерешительный
 
 ## Effekte
 ### Steine
@@ -28,6 +29,8 @@
 * kleiner Kontrollstab - небольшая панель управления
 * kleiner Stab - небольшой персонал
 * großer Stab - большой персонал
+* hohe Gravitation - высокая гравитация
+* niedrige Gravitation - низкая гравитация
 
 ## soundeffekte
 * Stein wird erstellt
