@@ -32,7 +32,7 @@
 * großer Stab - большой персонал
 * Schwergewicht - тяжеловес
 * Kosmonaut - космонавт
-* kapitalistische aggressoren - капиталистические агрессоры
+* Kapitalistische Aggressoren - капиталистические агрессоры
 
 ## soundeffekte
 * Stein wird erstellt
