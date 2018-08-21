@@ -30,8 +30,9 @@
 * kleiner Kontrollstab - небольшая панель управления
 * kleiner Stab - небольшой персонал
 * großer Stab - большой персонал
-* hohe Gravitation - высокая гравитация
-* niedrige Gravitation - низкая гравитация
+* Schwergewicht - тяжеловес
+* Kosmonaut - космонавт
+* kapitalistische aggressoren - капиталистические агрессоры
 
 ## soundeffekte
 * Stein wird erstellt
