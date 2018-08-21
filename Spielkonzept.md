@@ -6,24 +6,29 @@
 
 ## Effekte
 ### Steine
-* schwerer Stein
-* großer Stein
-* kleiner Stein
-* hüpfender Stein
-* eisiger Stein
-* schneller Stein
-* drehender Stein
-* explosiver Stein 
-* klebender Stein
-* Kettenstein
-* Glasstein
+* schwerer Stein - тяжелый камень
+* großer Stein - большой камень
+* kleiner Stein - маленький камень
+* springender Stein - прыгающий камень
+* eisiger Stein - ледяной камень
+* schneller Stein - быстрый камень
+* drehender Stein - поворотный камень
+* explosiver Stein - взрывчатый камень
+* klebender Stein - клейкий камень
+* Kettenstein - цепь камень
+* Glasstein - стекло камень
 
 ### Umgebung
-* Wind
-* Regen
-* Nacht
-* großer Kontrollstab
-* kleiner Kontrollstab
+* Wind - ветер
+* Regen - переполох
+* Nacht - ночь
+* großer Kontrollstab - большая панель управления
+* kleiner Kontrollstab - небольшая панель управления
+* kleiner Stab - небольшой персонал
+* großer Stab - большой персонал
+* Schwergewicht - тяжеловес
+* Kosmonaut - космонавт
+* Kapitalistische Aggressoren - капиталистические агрессоры
 
 ## Spielbeginn
 * Spieler heben Paddle hoch
