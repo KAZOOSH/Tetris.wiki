@@ -14,8 +14,8 @@
 * schneller Stein - быстрый камень
 * drehender Stein - поворотный камень
 * explosiver Stein - взрывчатый камень
-* klebender Stein - клейкий камень
-* Kettenstein - цепь камень
+_* klebender Stein - клейкий камень_
+_* Kettenstein - цепь камень_
 * Glasstein - стекло камень
 
 ### Umgebung
