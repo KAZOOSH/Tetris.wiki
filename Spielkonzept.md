@@ -6,11 +6,11 @@
 
 ## Effekte
 ### Steine
-* schwerer Stein - тяжелый камень
-* großer Stein - большой камень
+* schwerer Stein - тяжелый камень - "heavy"
+* großer Stein - большой камень - "big"
 * kleiner Stein - маленький камень
-* springender Stein - прыгающий камень
-* eisiger Stein - ледяной камень
+* springender Stein - прыгающий камень - "bouncy"
+* eisiger Stein - ледяной камень - "icy"
 * schneller Stein - быстрый камень
 * drehender Stein - поворотный камень
 * explosiver Stein - взрывчатый камень
